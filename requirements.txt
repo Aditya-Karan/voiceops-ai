@@ -1,0 +1,57 @@
+# ── Core ML stack ────────────────────────────────────────
+torch==2.3.1
+transformers==4.44.0
+peft==0.12.0
+trl==0.10.1
+bitsandbytes==0.43.3
+accelerate==0.33.0
+datasets==3.0.0
+huggingface_hub>=0.25.0
+
+# ── Audio (Phase 7) ──────────────────────────────────────
+openai-whisper==20231117
+librosa==0.10.2
+soundfile==0.12.1
+
+# ── Agentic AI / orchestration (Phase 5–6) ───────────────
+langchain==0.3.0
+langchain-community==0.3.0
+langchain-huggingface==0.1.0
+langgraph==0.2.14
+
+# ── RAG / vector store (Phase 4) ─────────────────────────
+chromadb==0.5.5
+sentence-transformers==3.1.1
+pypdf==4.3.1
+
+# ── Serving (Phase 3, 5, 8) ──────────────────────────────
+fastapi==0.115.0
+uvicorn==0.30.6
+pydantic==2.9.1
+
+# ── UI (Phase 8) ─────────────────────────────────────────
+gradio==4.44.0
+
+# ── Phase 1 data prep utilities ──────────────────────────
+requests>=2.31.0
+beautifulsoup4>=4.12.0
+pdfkit>=1.0.0           # requires wkhtmltopdf system binary
+gtts>=2.5.1             # synthetic audio generation for testing
+tqdm>=4.66.0
+python-dotenv>=1.0.0
+
+# ── Monitoring / observability ───────────────────────────
+wandb>=0.17.0
+
+# ── Dev / test ───────────────────────────────────────────
+pytest>=8.0.0
+pytest-asyncio>=0.23.0
+ipython>=8.0.0
+jupyter>=1.0.0
+
+# ── Phase 7 (LLaVA — installed at Phase 7, not Week 1) ───
+# pillow==10.4.0       # auto-installed by transformers / gradio
+
+# NOTE for Phase 3+ (do NOT install yet — they pull heavy CUDA wheels):
+# vllm>=0.6.0          # install only when you reach Phase 3 Strategy B
+# text-generation-inference is run via Docker, not pip

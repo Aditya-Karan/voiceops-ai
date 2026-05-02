@@ -1,0 +1,44 @@
+# FAQ URLs to scrape into data/faqs/ for ChromaDB ingestion (Phase 4).
+# One URL per line. Lines starting with '#' are ignored. Blank lines OK.
+# Add 20-30 URLs covering: shipping/delivery, returns/refunds, account/payment,
+# product issues, cancellation, contact policies. Diversify across vendors so
+# the RAG layer generalizes beyond a single retailer's wording.
+#
+# NOTE: URLs change. If a scrape fails with 404, replace with the current
+# equivalent. Verify each URL renders text content (not a JS-only SPA) by
+# opening it in a private browser tab first.
+
+# ── Amazon Help (consumer e-commerce) ─────────────────────────────────
+https://www.amazon.com/gp/help/customer/display.html?nodeId=GKM69DUUYKQWKWX7
+https://www.amazon.com/gp/help/customer/display.html?nodeId=GKM69DUUYKQWKWX7&pop-up=1
+https://www.amazon.com/gp/help/customer/display.html?nodeId=GNW5VKFXMF72FFCR
+https://www.amazon.com/gp/help/customer/display.html?nodeId=GFPVYK4STHWTM2BD
+
+# ── Flipkart Help Centre (India e-commerce) ───────────────────────────
+https://www.flipkart.com/helpcentre
+https://www.flipkart.com/helpcentre?catalog=55c9c6edb000000000000001
+https://www.flipkart.com/helpcentre?catalog=55c9c700b000000000000005
+
+# ── Generic SaaS support (template wording) ───────────────────────────
+https://help.shopify.com/en/manual/orders/refund-cancel-order
+https://help.shopify.com/en/manual/orders/cancel-delete-order
+https://www.zendesk.com/blog/customer-service-policies/
+
+# ── Returns / refunds policies ────────────────────────────────────────
+https://www.bestbuy.com/site/help-topics/return-exchange-policy/pcmcat260800050014.c?id=pcmcat260800050014
+https://www.target.com/c/return-policy/-/N-4sr7l
+https://www.walmart.com/help/article/walmart-s-return-policy/c2efe8b7c1f04bda8a72f48c0357a2d4
+
+# ── Telecom / utility customer support ────────────────────────────────
+https://www.att.com/support/article/wireless/KM1010604/
+https://www.t-mobile.com/support/account
+https://www.verizon.com/support/
+
+# ── Banking customer support (relevant for JP Morgan / Barclays target) ──
+https://www.chase.com/personal/customer-service
+https://www.bankofamerica.com/customer-service/contact-us/
+https://www.wellsfargo.com/help/
+
+# ── Travel / hospitality (overlaps MultiWOZ domain) ───────────────────
+https://www.expedia.com/service/
+https://www.booking.com/content/cs-help.en-us.html

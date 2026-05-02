@@ -1,0 +1,75 @@
+# ── Python ─────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ── Virtual environments ───────────────────────────
+voiceops-env/
+venv/
+env/
+.venv/
+
+# ── Notebooks ──────────────────────────────────────
+.ipynb_checkpoints/
+*.nbconvert.ipynb
+
+# ── Secrets ────────────────────────────────────────
+.env
+.env.local
+*.key
+*.pem
+
+# ── ML / data artifacts (DO NOT commit) ────────────
+models/
+!models/.gitkeep
+chroma_db/
+wandb/
+runs/
+voiceops-adapter/
+voiceops-merged-model/
+voiceops-mistral-finetuned/
+*.gguf
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+
+# ── Datasets / scraped data ────────────────────────
+data/raw/*
+!data/raw/.gitkeep
+data/faqs/*.pdf
+data/faqs/*.html
+data/cache/
+
+# ── Audio / image test files ───────────────────────
+*.wav
+*.mp3
+*.flac
+*.m4a
+*.ogg
+
+# ── HuggingFace cache ──────────────────────────────
+.cache/
+hf_cache/
+
+# ── IDE ────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# ── Logs ───────────────────────────────────────────
+*.log
+logs/
